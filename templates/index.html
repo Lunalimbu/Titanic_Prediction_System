@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Titanic Survival Prediction</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+</head>
+<body>
+<div class="container">
+    <h2>Titanic Survival prediction</h2>
+    <form method="POST">
+        <input type="number" name="Pclass" placeholder="Passenger Class (1-3)" required>
+        <select name="Sex">
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+        </select>
+
+        <input type="number" name="Age" placeholder="Age" required>
+        <input type="number" name="SibSp" placeholder="Siblings/Spouse" required>
+        <input type="number" name="Parch" placeholder="Parents/Children" required>
+
+        <input type="number" step="0.01" name="Fare" placeholder="Fare" required>
+        <select name="Embarked">
+            <option value="S">Southampton</option>
+            <option value="Q">Queenstown</option>
+        </select>
+
+        <select name="Deck">
+            <option value="U">Unknown</option>
+            <option value="B">B</option>
+            <option value="C">C</option>
+            <option value="D">D</option>
+            <option value="E">E</option>
+            <option value="F">F</option>
+            <option value="G">G</option>
+            <option value="T">T</option>
+        </select>
+
+        <button type="submit" >Predict</button>
+
+
+    </form>
+
+    <h3>{{result}}</h3>
+
+
+
+</div>
+
+</body>
+</html>
